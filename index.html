@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Início do link GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Fim do link GOOGLE FONTS -->
+
+    <!-- Início do link CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link rel="stylesheet" href="./css/reset.css" />
+    <!-- Fim do link CSS -->
+
+    <!-- Início do link CSS responsivo -->
+    <link rel="stylesheet" href="./css/responsive.css" media="screen"/>
+    <!-- Fim do link CSS responsivo -->
+
+    <!-- Início do link do bootstrap icons -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Fim do link do bootstrap icons -->
+
+    <title>Web Site - Responsivo</title>
+  </head>
+  <body>
+    <header id="header">
+      <div class="interface">
+        <section class="logo">
+          <img class="logo-branca" src="images/logotipob.png" alt="Logotipo do site" />
+          <img class="logo-preta" src="images/logotipop.png" alt="Logotipo do site" />
+        </section>
+
+        <section class="menu-desktop">
+          <nav aria-label="Navegação principal">
+            <ul>
+              <li><a href="#"> Início </a></li>
+              <li><a href="#"> Destinos </a></li>
+              <li><a href="#"> Hotéis </a></li>
+              <li><a href="#"> Passagens </a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="btn-contato">
+          <a href="#">
+            <button>Contato</button>
+          </a>
+        </section>
+
+        <!-- Início do menu mobile -->
+        <div class="btn-menu-mob" id="btn-menu-mob" aria-label="Abrir menu de navegação">
+          <div class="line-menumob-1"></div>
+          <div class="line-menumob-2"></div>
+        </div>
+
+        <section class="menu-mobile" id="menu-mobile" aria-label="Menu de navegação mobile">
+          <nav>
+            <ul>
+              <li><a href="#"> Início </a></li>
+              <li><a href="#"> Destinos </a></li>
+              <li><a href="#"> Hotéis </a></li>
+              <li><a href="#"> Passagens </a></li>
+            </ul>
+          </nav>
+        </section>
+        <!-- Fim do menu mobile -->
+
+      </div>
+    </header>
+
+    <section class="hero-site">
+
+        <div class="interface">
+
+            <div class="txt-hero">
+
+                <h1>Viaje pelo <span>mundo</span></h1>
+
+                <p>Encontre os melhores destinos, 
+                    <span>hotéis e passagens aéreas com os melhores preços.</span></p>
+
+                <a href="#"><button> Saiba Mais </button></a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="vantagens" aria-label="Vantagens da plataforma">
+        <div class="interface">
+
+          <article class="itens-container">
+            <div class="txt-itens">
+              <h3> <span>Viaje com</span><br> 
+                conforto </h3>
+              <p>Tenha uma experiência única e inesquecível com nossos serviços de alta qualidade.</p>
+            </div>
+
+            <div class="img-itens">
+              <img src="images/img-viaje.jpg" alt="Espaço interno do avião">
+            </div>
+
+          </article>          
+
+          <article class="itens-container">
+            <div class="img-itens item-1">
+              <img src="images/img-explore.jpg" alt=" Foto da frente do hotel">
+            </div>
+
+            <div class="txt-itens item-2">
+              <h3> <span>Explore o</span><br>mundo </h3>
+              <p>Descubra lugares incríveis ao redor do mundo com nossas ofertas exclusivas.</p>
+            </div>           
+
+          </article>
+
+          <article class="itens-container">
+
+            <div class="txt-itens">
+              <h3> <span> Nos melhores </span><br> 
+                hotéis </h3>
+              <p>Desfrute de estadias confortáveis e luxuosas nos melhores hotéis selecionados para você.</p>
+            </div>
+
+            <div class="img-itens">
+              <img src="images/img-hotel.jpg" alt="Espaço interno do avião">
+            </div>
+
+          </article>
+
+        </div>
+    </section>
+
+    <section class="contato">
+      <div class="interface">
+        <article class="txt-contato">
+          <h3>
+            Pronto para viajar? <span>Entre em contato conosco</span>
+          </h3>
+          <p>  E comece a planejar sua próxima aventura! </p>
+        </article>
+
+        <article class="icons-contato">
+          <a href="#">
+            <button> <i class="bi bi-whatsapp"></i> <p> Chamar no Whatsapp</p></button>
+          </a>
+          <a href="#">
+            <button><i class="bi bi-envelope-at-fill"></i> <p> Enviar e-mail </p></button>
+          </a>
+          <a href="#">
+            <button> <i class="bi bi-telephone-fill"></i> <p> Ligar </p></button>
+          </a>
+          <a href="#">
+            <button> <i class="bi bi-ui-checks"></i> <p> Formulário </p></button>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="hoteis">
+      <div class="interface">
+        <h3>Hospedagens? <span>Deixa com a gente</span></h3>
+        <p> Os melhores hotéis e pousadas para o máximo de conforto para você e sua família  </p>
+        <a href="#">
+          <button> Conheça os hotéis </button>
+        </a>
+      </div>
+
+      <div class="overlay"></div>
+
+    </section>
+
+    <section class="como-funciona">
+      <div class="interface">
+
+        <div class="txt-funciona">
+          <h3>Como <span> funciona?</span>
+        </div>
+
+        <div class="instrucoes">
+
+          <article class="instru-box">
+
+            <div class="img-instru-box">
+              <img src="images/customer-service-worker-svgrepo-com.png" alt="Atendente de suporte ao cliente">
+            </div>
+
+            <div class="txt-instru-box">
+              <h4> Fale com um de <span>nossos atendentes</span></h4>
+              <p>Nossos atendentes estão prontos para ajudar você a planejar sua viagem dos sonhos.</p>
+            </div>
+
+          </article>
+
+           <article class="instru-box">
+
+            <div class="img-instru-box">
+              <img src="images/strategy-planning-svgrepo-com.png" alt="Planejamento de estratégia">
+            </div>
+
+            <div class="txt-instru-box">
+              <h4> Planeje sua <span>viagem</span></h4>
+              <p>Juntos, vamos escolher os melhores destinos, hotéis e passagens aéreas para você.</p>
+            </div>
+
+          </article>
+
+           <article class="instru-box">
+
+            <div class="img-instru-box">
+              <img src="images/planet-earth-global-svgrepo-com.png" alt="Globo terrestre">
+            </div>
+
+            <div class="txt-instru-box">
+              <h4> Partiu <span>viajar</span></h4>
+              <p>Agora é só arrumar as malas e aproveitar sua viagem dos sonhos!</p>
+            </div>
+
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+     <section class="contato">
+      <div class="interface">
+        <article class="txt-contato">
+          <h3>
+            Pronto para viajar? <span>Entre em contato conosco</span>
+          </h3>
+          <p>  E comece a planejar sua próxima aventura! </p>
+        </article>
+
+        <article class="icons-contato">
+          <a href="#">
+            <button> <i class="bi bi-whatsapp"></i> <p> Chamar no Whatsapp</p></button>
+          </a>
+          <a href="#">
+            <button><i class="bi bi-envelope-at-fill"></i> <p> Enviar e-mail </p></button>
+          </a>
+          <a href="#">
+            <button> <i class="bi bi-telephone-fill"></i> <p> Ligar </p></button>
+          </a>
+          <a href="#">
+            <button> <i class="bi bi-ui-checks"></i> <p> Formulário </p></button>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="interface">
+        <section class="top-footer">
+
+          <a href="#"><button><i class="bi bi-envelope-check"></i></button></a>
+          <a href="#"><button><i class="bi bi-linkedin"></i></button></a>
+          <a href="#"><button><i class="bi bi-instagram"></i></button></a>
+        </section>
+
+        <section class="middle-footer">
+          <a href="#"> Suporte </a>
+          <a href="#"> Informações </a>
+          <a href="#"> Marketing </a>
+        </section>
+
+        <section class="bottom-footer">
+          <p> &copy; 2024 TravelingTheWorld. Todos os direitos reservados. </p>
+        </section>
+      </div>
+    </footer>
+
+    <!-- Início do scripts de JS -->
+    <script src="js/menu.js"></script>
+    <script src="js/btn-menu-mob.js"></script>
+    <!-- Fim do scripts de JS -->
+
+  </body>
+</html>
